@@ -532,7 +532,7 @@ class Session {
 
     Optional<InetSocketAddress> remoteAddress() {
         if (connected()) {
-            return Optional.of(mqttConnection.remoteAddress());
+            return Optional.ofNullable(mqttConnection.remoteAddress());
         }
         return Optional.empty();
     }
