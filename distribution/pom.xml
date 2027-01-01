@@ -5,7 +5,7 @@
         <relativePath>../pom.xml</relativePath>
         <artifactId>moquette-parent</artifactId>
         <groupId>com.timecho.moquette</groupId>
-        <version>0.19-SNAPSHOT</version>
+        <version>0.19.3</version>
     </parent>
 
     <artifactId>distribution</artifactId>
